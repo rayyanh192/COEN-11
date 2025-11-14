@@ -1,0 +1,29 @@
+// CSEN 11, Fall 24
+// Lab 7: main
+// Rayyan Hussain
+
+#include <stdio.h>
+#include <string.h>
+#include <stdlib.h>
+#include <stdbool.h>
+
+typedef struct countryNode {
+    char country[20];
+    int medals[3];
+    struct countryNode *next;
+    struct countryNode *prev;
+} CountryNode;
+
+extern CountryNode *head;
+extern CountryNode *tail;
+
+void sort();
+int insert(char *newCountry, int newMedal);
+int deleteadjust(char *newCountry, int userMedal);
+int deletecountry(char *newCountry);
+int show_all();
+int delete(char *newCountry, int userMedal);
+void readFile(char *fileName);
+void saveFile(char *fileName);
+void insertTail(char country[], int gold, int silver, int bronze);
+
